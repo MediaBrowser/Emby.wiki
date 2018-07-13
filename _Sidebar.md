@@ -1,4 +1,4 @@
-[[[logo.png|alt="Emby Logo"|width=200px]]](https://emby.media)
+[[[logo.png|alt="Emby Logo"|width=180px]]](https://emby.media)
 
 ### Menu
 * [Wiki home](Home)
