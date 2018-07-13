@@ -1,6 +1,4 @@
-![](logo96.png)
-
-[[[logo96.png|alt="Emby Logo"|height=210px|width=210px]]](https://emby.media)
+[[[logo96.png|alt="Emby Logo"|height=144px|width=144px|align="center"|halign="center"]]](https://emby.media)
 
 ### Menu
 * [Wiki home](Home)
