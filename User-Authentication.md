@@ -1,5 +1,4 @@
-<table>
-  <tr></tr>
+<table><tr />
   <tr>
     <th valign="top">Note</th>
     <td>The Emby API supports two different authentication schemes. This page describes User Authentication. Please also see
@@ -13,14 +12,12 @@
 
 Add the following request header on every request:
 
-<table>
-  <tr></tr>
-  <tr>
-    <td>
-Authorization=Emby UserId="e8837bc1-ad67-520e-8cd2-f629e3155721", Client="Android", Device="Samsung Galaxy SIII", DeviceId="xxx", Version="1.0.0.0"
-</td>
-  </tr>
-</table>
+<table><tr /><tr><td>
+Authorization=Emby UserId="e8837bc1-ad67-520e-8cd2-f629e3155721",   
+
+Client="Android", Device="Samsung Galaxy SIII", DeviceId="xxx", Version="1.0.0.0"
+
+</td></tr></table>
 
 | Parameter   | Value |
 |----------|-------------------------------------------------------------|
