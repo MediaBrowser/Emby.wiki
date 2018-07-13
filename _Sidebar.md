@@ -1,6 +1,5 @@
 ### Menu
 * [Wiki home](wiki)
-* [Assets](assets)
 
 ### Authentication
 * [User Authentication](User-Authentication)
@@ -8,7 +7,7 @@
 
 ### API Workflow
 * [Locating the Server](Locating-the-Server)
-* [Emby Connect](Emby_Connect)
+* [Emby Connect](Emby-Connect)
 * [Browsing the Library](Browsing-the-Library)
 * [Latest Items](Latest-Items)
 * [Item Information](Item-Information)
