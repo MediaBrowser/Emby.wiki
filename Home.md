@@ -35,11 +35,11 @@ Appropriate values are *"application/json"* or *"application/xml"*.
 ### Authentication
 
 There are two different ways to authenticate with Emby Server:
-* **[User Authentication](Authentication.md)**<br />
+* **[User Authentication](User-Authentication)**<br />
 With user authentication, you can log in to Emby Server by transmitting a username and a password.<br />
 Typical use of this method is the development of client applications that will be interactively operated by an Emby user.<br />
 
-* **[API Key Authentication](ApiKeyAuthentication.md)**<br />
+* **[API Key Authentication](Api-Key-Authentication)**<br />
 This authentication method allows accessing the Emby Server API by using a static token.
 Authentication via API key is the right choice for integration scenarios with other applications, servers or services that are not tied to a certain user's context.
 
