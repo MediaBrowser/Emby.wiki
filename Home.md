@@ -1,18 +1,18 @@
 ## Emby Developer Documentation
 
-> ##### Developer Audience
-> 
-> <table>
->   <tr></tr>
->   <tr>
->     <td>
-> 
-> This wiki is written for developers. 
-> 
-> For user documentation please visit the [Emby User Wiki](https://github.com/MediaBrowser/Wiki/wiki)
-> </td>
->   </tr>
-> </table>
+##### Developer Audience
+
+<table>
+  <tr></tr>
+   <tr>
+    <td>
+
+This wiki is written for developers. 
+
+For user documentation please visit the [Emby User Wiki](https://github.com/MediaBrowser/Wiki/wiki)
+</td>
+  </tr>
+</table>
 
 This wiki provides general information about developing solutions targeting the Emby Server API.
 It is recommended to read through the topics on the right side before getting started.
