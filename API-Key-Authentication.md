@@ -18,7 +18,7 @@ To grant access to an external service or server application you will need to cr
 **Important:** It is highly recommended to create separate API keys for each systemn you are granting access to your server.
 This will allow you to revoke a single access permissions without affecting the others.
 
-##### Creating an API Key
+#### Creating an API Key
 To create an API key please follow these steps:
 
 * You need to have access to a running installation of Emby Server as an administrator
@@ -46,6 +46,7 @@ An even easier method is to transmit the API key as a query string parameter nam
 Example:
 
 ```
-http://localhos:8096/emby/System/Info?api_key=123456789987654321_
+http://localhost:8096/emby/System/Info?api_key=123456789987654321_
 ```
+    
 
