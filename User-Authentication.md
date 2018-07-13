@@ -4,7 +4,7 @@
     <th valign="top">Note</th>
     <td>The Emby API supports two different authentication schemes. This page describes User Authentication. Please also see
 
-[API Key Authentication](ApiKeyAuthentication.md)
+[API Key Authentication](Api-Key-Authentication)
 </td>
   </tr>
 </table>
