@@ -2,9 +2,12 @@
 * [Wiki home](wiki)
 * [Assets](assets)
 
+### Authentication
+* [User Authentication](Authentication)
+* [API Key Authentication](ApiKeyAuthentication)
+
 ### API Workflow
 * [Locating the Server](Locating-the-Server)
-* [Authentication](Authentication)
 * [Emby Connect](Emby_Connect)
 * [Browsing the Library](Browsing-the-Library)
 * [Latest Items](Latest-Items)
