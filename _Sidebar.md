@@ -4,7 +4,7 @@
 
 ### Authentication
 * [User Authentication](User-Authentication)
-* [API Key Authentication](ApiKeyAuthentication)
+* [API Key Authentication](Api-Key-Authentication)
 
 ### API Workflow
 * [Locating the Server](Locating-the-Server)
