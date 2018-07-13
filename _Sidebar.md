@@ -1,5 +1,5 @@
 ### Menu
-* [Wiki home](wiki)
+* [Wiki home](Home)
 
 ### Authentication
 * [User Authentication](User-Authentication)
