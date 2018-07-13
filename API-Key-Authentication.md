@@ -1,8 +1,7 @@
-<table>
-  <tr></tr>
-  <tr>
-    <th valign="top">Note</th>
-    <td>The Emby API supports two different authentication schemes. This page describes API Key Authentication. Please also see
+<table width="100%"><tr /><tr><th valign="top">Note</th>
+    <td>The Emby API supports two different authentication schemes. 
+
+This page describes API Key Authentication. Please also see
 
 [User Authentication](User-Authentication)
 </td>
