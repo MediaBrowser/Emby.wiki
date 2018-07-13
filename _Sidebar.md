@@ -3,7 +3,7 @@
 * [Assets](assets)
 
 ### Authentication
-* [User Authentication](Authentication)
+* [User Authentication](User-Authentication)
 * [API Key Authentication](ApiKeyAuthentication)
 
 ### API Workflow
