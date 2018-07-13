@@ -45,7 +45,7 @@ An even easier method is to transmit the API key as a query string parameter nam
 Example:
 
 ```
-http://localhost:8096/emby/System/Info?api_key=123456789987654321_
+http://localhost:8096/emby/System/Info?api_key=123456789987654321
 ```
     
 
