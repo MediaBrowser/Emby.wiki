@@ -1,3 +1,7 @@
+![](logo96.png)
+
+[[[logo96.png|alt="Emby Logo"|height=210px|width=210px]]](https://emby.media)
+
 ### Menu
 * [Wiki home](Home)
 
