@@ -59,7 +59,7 @@ Allows browsing through all details but without interaction.<br />
 With this variant you can not only view all API definitions - you will also be able to interactively perform calls against the API and view the results.<br />
 This variant must be launched from the Server Dashboard of a running Emby Server installation.
 
-###### Launching the Interactive API Browser
+##### Launching the Interactive API Browser
 To launch the interactive version of the API Browser please follow these steps:
 
 * You need to have access to a running installation of Emby Server as an administrator
@@ -70,12 +70,10 @@ This is the web UI where you have performed all configuration of Emby Server<br 
 * On the bottom you will see a number of links
 * Click on **Api**, and the API Browser will open in a new window.
  
-![](emby_apibrowserlink_marked.jpg) <!-- .element height="300px" width="200px" -->
-
-{:height="700px" width="400px"}
+![](emby_apibrowserlink_marked.jpg) 
 
 ## API Client Libraries
-{:background: blue; color: green;}
+
 Additionally, other sources for API documentation are the official API client libraries.
 
 * [JavaScript ApiClient](https://github.com/MediaBrowser/Emby.ApiClient.Javascript)
