@@ -20,18 +20,18 @@ Within the next 6-9 months, Emby will move to exclusively support .NET Core, and
 `<Project Sdk="Microsoft.NET.Sdk">`
 
   `<PropertyGroup>`
-    `<TargetFrameworks>netstandard1.3;</TargetFrameworks>`
+    `<TargetFrameworks>netstandard2.0;</TargetFrameworks>`
     `<AssemblyVersion>1.0.0.0</AssemblyVersion>`
     `<FileVersion>1.0.0.0</FileVersion>`
   `</PropertyGroup>`
 
   `<ItemGroup>`
-    `<PackageReference Include="mediabrowser.server.core" Version="3.3.13" />`
+    `<PackageReference Include="mediabrowser.server.core" Version="3.5" />`
   `</ItemGroup>`
 
 `</Project>`
 
-This will change the targeting from .NET Standard 2.0 to .NET Standard 1.3, and it will add a reference to the Emby nuget package. Note that if you wish to target .NET Core only, then you are free to change the 1.3 to 1.6, or even 2.0 if absolutely necessary.
+This will will add a reference to the Emby nuget package.
 
 3. Build again to ensure Visual Studio has picked up the external changes.
 
@@ -69,10 +69,6 @@ This is done by creating a class that implements the IServerEntryPoint interface
 
 If your plugin will be a premium plugin, see IRequiresRegistration in [Other Interfaces](Other-Interfaces).
 
-## Unable to Compile with .NET Standard 1.3
-
-You should make every effort to compile with .NET Standard 1.3 because this will simplify your deployment process by allowing you to produce a single binary that is compatible with the .NET Framework, Mono, and .NET Core. If at first you can't compile, check the API's within .NET Standard 1.3 and see if something else is available.
-
 In addition, use these Emby interfaces when applicable:
 
 * IFileSystem
@@ -80,28 +76,6 @@ In addition, use these Emby interfaces when applicable:
 * INetworkManager
 * IProcessFactory
 * IZipClient
-
-If you're still unable to compile, then read on to learn how you can multi-target for different runtimes and have full access to all .NET api's.
-
-To dual target, change the TargetFrameworks line in your .csproj file to be:
-
-`<TargetFrameworks>netstandard2.0;net46;</TargetFrameworks>`
-
-Now, when you build the solution, this will produce separate .dll files for the .NET Framework and .NET Core. This will provide full access to all .NET api's, but with the following drawbacks:
-
-* When submitting updates to the Emby catalog, you'll need to submit separately for each runtime.
-* The .dll file will no longer be portable between Emby installations, and users will need to install from the Emby plugin catalog to ensure they get the right one.
-
-## Submitting to the Emby Catalog with Dual Assemblies
-
-In the Emby catalog, all .dll files must have a unique version. This means that if you're creating dual assemblies, you'll need separate assemblies with distinct version numbers. For example, let's say you want to submit plugin update 3.1.2. Your procedure would be as follows:
-
-* Update your .csproj to version 3.1.2.0
-* Build in Release mode
-* Upload the net46 assembly to the Emby catalog with version number 3.1.2.0. In the upload dialog box, select supports .NET Framework and uncheck .NET Core.
-* Update your .csproj to version 3.1.2.1
-* Build in Release mode
-* Upload the netstandard2.0 assembly to the Emby catalog with version number 3.1.2.1. In the upload dialog box, select supports .NET Core and uncheck .NET Framework.
 
 ## Debugging
 
