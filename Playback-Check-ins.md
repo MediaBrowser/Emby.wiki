@@ -19,6 +19,8 @@ The body of the request should be a JSON object with the following properties:
 * PlayMethod (string) = ['Transcode' or 'DirectStream' or 'DirectPlay']
 * PlaySessionId
 * LiveStreamId
+* PlaylistIndex (current index in the play queue)
+* PlaylistLength (current length of the play queue)
 
 The content type of the request should be **application/json**.
 
