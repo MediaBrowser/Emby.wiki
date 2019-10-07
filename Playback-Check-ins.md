@@ -49,10 +49,24 @@ If the user is playing a server library item, simply supply the ItemId property 
 
 To report progress make an HTTP POST call to **/Sessions/Playing/Progress**
 
-The contents of the request are identical to the playback start message. Playback progress should be reported at the following times:
+The contents of the request are identical to the playback start message, except with an additional EventName property. Playback progress should be reported at the following times:
 
 * Automatically every 10 seconds
 * Immediately following any user interaction with the player, for example, pause, un-pause, etc.
+
+The EventName property tells the server why you're reporting progress. It accepts the following values:
+
+* TimeUpdate
+* Pause
+* Unpause
+* VolumeChange
+* RepeatModeChange
+* AudioTrackChange
+* SubtitleTrackChange
+* PlaylistItemMove
+* PlaylistItemRemove
+* PlaylistItemAdd
+* QualityChange
 
 The server will automatically increment playback progress every second, so it is not necessary to automatically report more often than at 10 second intervals. The progress reports coming from the app will be used to re-calibrate the automatic progress increment on the server.
 
