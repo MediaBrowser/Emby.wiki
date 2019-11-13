@@ -1,4 +1,4 @@
-### Before beginning any development please be aware of the following policy for any code included in either the Emby core components or plug-ins presented in our plug-in catalog.
+### Before beginning any development please be aware of the following policy for any code included in any plug-ins presented in our plug-in catalog.
 
 We hope to provide an open environment (via plug-ins) for contributing valuable functionality to the Emby universe and encourage all plug-in developers as long as they follow one simple rule: 
 
