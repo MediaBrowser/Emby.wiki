@@ -9,7 +9,7 @@
 
 This wiki is written for developers. 
 
-For user documentation please visit the [Emby User Wiki](https://github.com/MediaBrowser/Wiki/wiki)
+For user documentation please visit the [Emby Knowledge Base](https://support.emby.media)
 </td>
   </tr>
 </table>
