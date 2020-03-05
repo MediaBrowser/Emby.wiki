@@ -7,8 +7,8 @@ We hope to provide an open environment (via plug-ins) for contributing valuable 
 This includes but is not limited to:
 
 * Directly violating the Terms of Use or Terms of Service of any source of data
-* Using 'web scraping' techniques to obtain data from a web site.
-* Including or otherwise distributing code or libraries in a manner that violates the license terms of those particular libraries or the license terms of Emby (GPL 2.1).
+* Using 'web scraping' techniques to obtain data from a web site unless that site grants consent to use that method of data gathering or the site contains public-domain information only.
+* Including or otherwise distributing code or libraries in a manner that violates the license terms of those particular libraries or the license terms of Emby.
 
 Any plug-in that violates this rule will be removed from the plug-in catalog without notice.  We appreciate your cooperation and, as a software developer, you should fully embrace this policy as it also protects you against others freely distributing the results of your hard work.
 
