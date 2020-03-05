@@ -14,7 +14,7 @@ Any plug-in that violates this rule will be removed from the plug-in catalog wit
 
 ***
 
-##Examples of prohibited content:
+**Examples of prohibited content:**
 
 The following are some examples of practices that we know would violate this policy.
 
