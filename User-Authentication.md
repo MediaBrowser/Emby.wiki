@@ -35,6 +35,8 @@ The dashboard currently displays customized icons for the following clients:
 
 Make a call to [**/Users/Public**](http://swagger.emby.media/?staticview=true#/UserService) to get all public users.
 
+Public users are users that the server admin has allowed to be displayed visually on the login screen. This can be managed by the server administrator by editing user permissions for each user.
+
 If there are records returned, the app has the option of displaying the users in a visual login screen. This is up to the application developer to decide. If there are no records returned then present a username/password text entry form.
 
 For each user, if PrimaryImageTag has a value, that indicates the user has an image. The image can then be downloaded using [**/Users/{Id}/Images/\{Type\}**](http://swagger.emby.media/?staticview=true#/ImageService). See [images](Images).
