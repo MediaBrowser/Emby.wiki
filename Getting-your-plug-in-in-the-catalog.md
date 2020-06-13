@@ -2,7 +2,7 @@ After you have developed a plug-in for Emby, the next step is to get it into the
 
 - First, request a developer id from the MB team by sending a PM to ebr or posting in the dev forum that you are ready to publish.
 
-- Once you have your credentials you'll need to go to: http://www.mb3admin.com/admin/ and login with the user and password you were provided.
+- Once you have your credentials you'll need to go to: https://plugins.emby.tv/admin/packages.html and login with the user and password you were provided.
 
 - Then go to the "Packages" area.  This is where you will define your plug-ins (as a user-installed package) and upload versions of them.
 
