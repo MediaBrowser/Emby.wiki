@@ -47,13 +47,9 @@ Each user has a HasPassword property. This is used to determine if the user shou
 
 Authenticate using [**/Users/AuthenticateByName**](http://swagger.emby.media/?staticview=true#/UserService). A 200 status code indicates success, while anything in the 400 or 500 range indicates failure.
 
-The password must be sent in the body, in three different form fields:
+The password must be sent in the body:
 
 - pw - password in plain text
-- password - password in **Sha1**
-- passwordMd5 - password in **MD5**
-
-**IMPORTANT** - The Emby login API is in a state of transition, and this is why three different forms of the password are required. Beginning April 1, 2018, only the "pw" param will be required. Until then, all three are needed in order to support both newer and older servers.
 
 * The return result object will have an **AccessToken** property. This should be included in all subsequent Http requests using the header **X-Emby-Token**.
 
