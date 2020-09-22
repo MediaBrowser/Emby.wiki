@@ -164,3 +164,6 @@ Below are the list of known core command **names**, along with the list of prope
 * PlayMediaSource - used to indicate support for media source selection for an item,
 * PlayTrailers (Arguments: ItemId),
 * DisplayMessage (Arguments: Header, Text, TimeoutMs - if timeout is omitted, message should be modal)
+* SetPlaybackRate (Arguments: PlaybackRate - floating point playback rate value)
+* SetSubtitleOffset (Arguments: SubtitleOffset - floating point subtitle offset value)
+* IncrementSubtitleOffset (Arguments: Increment - floating point subtitle offset increment value)
