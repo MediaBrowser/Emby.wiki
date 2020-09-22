@@ -21,6 +21,8 @@ The body of the request should be a JSON object with the following properties:
 * LiveStreamId
 * PlaylistIndex (current index in the play queue)
 * PlaylistLength (current length of the play queue)
+* SubtitleOffset (floating point value)
+* PlaybackRate (floating point value)
 
 The content type of the request should be **application/json**.
 
@@ -67,6 +69,8 @@ The EventName property tells the server why you're reporting progress. It accept
 * PlaylistItemRemove
 * PlaylistItemAdd
 * QualityChange
+* SubtitleOffsetChange
+* PlaybackRateChange
 
 The server will automatically increment playback progress every second, so it is not necessary to automatically report more often than at 10 second intervals. The progress reports coming from the app will be used to re-calibrate the automatic progress increment on the server.
 
