@@ -20,7 +20,7 @@ Emby Server runs on two different runtimes: .NET Core 2.0+, and Mono. The follow
   `</PropertyGroup>`
 
   `<ItemGroup>`
-    `<PackageReference Include="mediabrowser.server.core" Version="3.5" />`
+    `<PackageReference Include="mediabrowser.server.core" Version="4.8.0.80" />`
   `</ItemGroup>`
 
 `</Project>`
