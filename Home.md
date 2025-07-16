@@ -1,5 +1,10 @@
 ## Emby Developer Documentation
 
+Please use our new developer guide at:
+https://dev.emby.media/index.html
+
+The contents of this article are now legacy.
+
 ##### Developer Audience
 
 <table>
